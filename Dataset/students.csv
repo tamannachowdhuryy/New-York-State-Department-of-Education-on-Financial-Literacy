@@ -1,0 +1,501 @@
+id,age,school_location,grade_level,currently_attending,working,current_salary,credit_cards,credit_limit,pay_full_balance,pay_min_balance
+S0001,15,Bronx,10,Yes,Yes,4031,1,2548,Yes,Yes
+S0002,16,Brooklyn,12,Yes,Yes,6076,2,2270,Yes,Yes
+S0003,18,Brooklyn,12,Yes,No,0,2,3314,Yes,No
+S0004,18,Staten Island,11,Yes,Yes,4365,2,4040,No,Yes
+S0005,18,Queens,10,Yes,Yes,9580,0,0,No,Yes
+S0006,16,Brooklyn,11,Yes,No,0,0,0,No,No
+S0007,15,Queens,9,Yes,No,0,1,1360,No,Yes
+S0008,18,Manhattan,10,Yes,No,0,1,1208,Yes,No
+S0009,19,Bronx,11,Yes,No,0,1,1089,No,No
+S0010,17,Queens,9,Yes,Yes,13536,1,1626,Yes,No
+S0011,19,Staten Island,12,Yes,Yes,5549,2,4864,Yes,Yes
+S0012,17,Manhattan,11,Yes,No,0,0,0,No,Yes
+S0013,17,Brooklyn,11,Yes,Yes,12774,2,2248,Yes,Yes
+S0014,18,Brooklyn,12,Yes,No,0,0,0,No,No
+S0015,16,Manhattan,11,Yes,No,0,1,1101,No,No
+S0016,16,Bronx,12,Yes,Yes,10004,2,4948,Yes,No
+S0017,16,Brooklyn,9,Yes,Yes,2902,1,1729,No,No
+S0018,15,Bronx,10,Yes,No,0,0,0,Yes,Yes
+S0019,16,Staten Island,12,Yes,Yes,13178,1,1535,Yes,No
+S0020,17,Bronx,12,Yes,Yes,14759,0,0,No,No
+S0021,15,Manhattan,12,Yes,Yes,4313,2,5738,No,No
+S0022,18,Bronx,10,Yes,No,0,1,2786,No,No
+S0023,19,Bronx,10,Yes,Yes,14127,2,1024,No,Yes
+S0024,16,Brooklyn,9,Yes,Yes,13208,2,1310,Yes,Yes
+S0025,19,Queens,11,Yes,No,0,0,0,No,No
+S0026,19,Brooklyn,12,Yes,Yes,4937,1,2362,No,Yes
+S0027,17,Staten Island,11,Yes,No,0,1,1568,Yes,No
+S0028,19,Brooklyn,12,Yes,Yes,14064,0,0,No,No
+S0029,14,Queens,9,Yes,Yes,3631,2,3568,Yes,Yes
+S0030,14,Bronx,11,Yes,No,0,1,985,Yes,Yes
+S0031,19,Manhattan,10,Yes,Yes,3084,1,1274,No,No
+S0032,17,Manhattan,10,Yes,Yes,8268,1,2075,No,Yes
+S0033,15,Queens,9,Yes,Yes,9172,2,4376,No,Yes
+S0034,19,Manhattan,12,Yes,No,0,1,1649,No,No
+S0035,19,Queens,9,Yes,Yes,5338,0,0,No,No
+S0036,19,Queens,11,Yes,No,0,2,3362,Yes,Yes
+S0037,15,Staten Island,11,Yes,No,0,0,0,Yes,No
+S0038,14,Staten Island,9,Yes,No,0,2,5864,Yes,Yes
+S0039,15,Brooklyn,9,Yes,Yes,9726,1,2167,No,No
+S0040,16,Brooklyn,12,Yes,No,0,0,0,Yes,No
+S0041,15,Staten Island,12,Yes,No,0,2,3222,Yes,Yes
+S0042,15,Manhattan,9,Yes,No,0,0,0,No,No
+S0043,14,Queens,12,Yes,Yes,14811,1,1166,No,No
+S0044,16,Staten Island,9,Yes,No,0,1,596,No,No
+S0045,18,Bronx,11,Yes,Yes,13536,1,2823,No,Yes
+S0046,17,Queens,11,Yes,Yes,4186,0,0,No,No
+S0047,14,Staten Island,12,Yes,No,0,2,5842,Yes,Yes
+S0048,18,Queens,11,Yes,Yes,9041,0,0,No,Yes
+S0049,17,Bronx,12,Yes,Yes,8090,2,5074,No,No
+S0050,18,Bronx,10,Yes,Yes,4520,0,0,Yes,Yes
+S0051,15,Brooklyn,12,Yes,Yes,6889,0,0,Yes,Yes
+S0052,15,Brooklyn,9,Yes,No,0,2,4524,No,No
+S0053,15,Manhattan,11,Yes,Yes,13604,1,543,No,No
+S0054,18,Brooklyn,10,Yes,Yes,12628,1,2899,No,No
+S0055,19,Brooklyn,10,Yes,Yes,14305,0,0,No,Yes
+S0056,14,Staten Island,9,Yes,Yes,5217,1,838,No,Yes
+S0057,17,Staten Island,9,Yes,No,0,0,0,No,No
+S0058,17,Brooklyn,10,Yes,No,0,2,4916,Yes,Yes
+S0059,15,Queens,12,Yes,Yes,4686,2,4094,Yes,No
+S0060,17,Staten Island,10,Yes,Yes,2908,1,2946,Yes,No
+S0061,18,Manhattan,12,Yes,No,0,1,507,No,Yes
+S0062,18,Staten Island,10,Yes,No,0,2,2378,No,Yes
+S0063,16,Manhattan,9,Yes,Yes,5961,1,645,Yes,No
+S0064,16,Bronx,10,Yes,Yes,14654,0,0,No,No
+S0065,18,Queens,10,Yes,No,0,0,0,Yes,No
+S0066,19,Bronx,10,Yes,Yes,7672,0,0,Yes,Yes
+S0067,16,Staten Island,10,Yes,No,0,1,2374,Yes,Yes
+S0068,18,Manhattan,9,Yes,No,0,0,0,No,No
+S0069,14,Bronx,10,Yes,No,0,2,5928,Yes,Yes
+S0070,17,Queens,11,Yes,Yes,11103,0,0,No,No
+S0071,18,Brooklyn,10,Yes,Yes,9555,1,1091,Yes,Yes
+S0072,15,Queens,9,Yes,No,0,2,4756,Yes,No
+S0073,14,Bronx,11,Yes,No,0,2,4564,Yes,Yes
+S0074,18,Bronx,12,Yes,Yes,6463,2,3590,Yes,No
+S0075,17,Staten Island,12,Yes,No,0,2,3612,No,Yes
+S0076,18,Staten Island,11,Yes,No,0,0,0,Yes,No
+S0077,17,Brooklyn,12,Yes,Yes,10833,1,2362,No,Yes
+S0078,17,Brooklyn,10,Yes,Yes,2420,1,2377,Yes,No
+S0079,18,Queens,10,Yes,Yes,4136,0,0,Yes,No
+S0080,15,Staten Island,12,Yes,No,0,0,0,Yes,No
+S0081,15,Staten Island,9,Yes,No,0,2,1900,No,Yes
+S0082,19,Bronx,12,Yes,No,0,0,0,Yes,No
+S0083,16,Bronx,12,Yes,No,0,2,1830,Yes,Yes
+S0084,16,Brooklyn,9,Yes,No,0,2,2824,No,No
+S0085,17,Brooklyn,11,Yes,Yes,6963,1,1747,Yes,Yes
+S0086,18,Staten Island,12,Yes,No,0,1,2447,No,No
+S0087,18,Manhattan,12,Yes,Yes,10296,1,2451,No,No
+S0088,14,Manhattan,9,Yes,No,0,2,1244,Yes,Yes
+S0089,15,Manhattan,10,Yes,Yes,14668,2,1342,No,No
+S0090,17,Staten Island,11,Yes,No,0,0,0,No,Yes
+S0091,15,Staten Island,9,Yes,Yes,7753,1,2599,Yes,Yes
+S0092,14,Staten Island,11,Yes,Yes,2850,0,0,Yes,Yes
+S0093,16,Manhattan,10,Yes,Yes,6484,1,653,No,No
+S0094,15,Queens,10,Yes,No,0,0,0,No,Yes
+S0095,18,Brooklyn,9,Yes,No,0,0,0,No,No
+S0096,14,Manhattan,12,Yes,Yes,2083,2,3330,Yes,No
+S0097,17,Bronx,10,Yes,No,0,1,1302,No,Yes
+S0098,14,Queens,12,Yes,Yes,4097,0,0,Yes,Yes
+S0099,19,Queens,10,Yes,No,0,0,0,No,Yes
+S0100,19,Brooklyn,9,Yes,No,0,2,3270,Yes,Yes
+S0101,15,Brooklyn,9,Yes,Yes,10764,2,1982,No,No
+S0102,18,Staten Island,11,Yes,Yes,14433,0,0,Yes,Yes
+S0103,19,Bronx,11,Yes,Yes,10684,1,2589,Yes,Yes
+S0104,17,Manhattan,11,Yes,No,0,2,2146,No,Yes
+S0105,15,Manhattan,12,Yes,No,0,1,2320,Yes,Yes
+S0106,18,Bronx,12,Yes,No,0,2,2692,Yes,No
+S0107,18,Manhattan,9,Yes,No,0,2,3986,No,No
+S0108,16,Manhattan,10,Yes,No,0,0,0,Yes,Yes
+S0109,18,Queens,12,Yes,Yes,14888,1,596,Yes,No
+S0110,14,Queens,10,Yes,No,0,1,1260,No,Yes
+S0111,15,Brooklyn,10,Yes,No,0,1,2807,Yes,No
+S0112,19,Staten Island,10,Yes,No,0,1,862,No,Yes
+S0113,19,Manhattan,9,Yes,No,0,0,0,No,Yes
+S0114,14,Manhattan,11,Yes,No,0,2,2282,No,No
+S0115,18,Staten Island,10,Yes,Yes,13668,2,3520,Yes,No
+S0116,15,Brooklyn,9,Yes,Yes,10432,1,2522,Yes,No
+S0117,14,Manhattan,9,Yes,No,0,1,1888,No,Yes
+S0118,14,Brooklyn,12,Yes,No,0,2,2400,No,No
+S0119,16,Bronx,9,Yes,Yes,2923,2,5252,Yes,No
+S0120,14,Staten Island,12,Yes,No,0,2,3514,Yes,Yes
+S0121,14,Queens,12,Yes,Yes,9885,0,0,No,Yes
+S0122,19,Manhattan,11,Yes,No,0,0,0,Yes,No
+S0123,14,Brooklyn,12,Yes,No,0,0,0,Yes,Yes
+S0124,18,Manhattan,10,Yes,Yes,8039,0,0,Yes,Yes
+S0125,15,Queens,11,Yes,No,0,2,5290,No,No
+S0126,18,Brooklyn,10,Yes,Yes,2250,2,5346,No,Yes
+S0127,17,Staten Island,9,Yes,No,0,1,1076,No,No
+S0128,16,Manhattan,10,Yes,Yes,7308,1,1034,Yes,Yes
+S0129,15,Brooklyn,10,Yes,Yes,4309,0,0,Yes,No
+S0130,18,Bronx,9,Yes,Yes,14383,0,0,No,Yes
+S0131,14,Staten Island,10,Yes,Yes,4085,0,0,Yes,No
+S0132,17,Queens,12,Yes,No,0,0,0,Yes,Yes
+S0133,19,Queens,10,Yes,No,0,0,0,Yes,No
+S0134,15,Manhattan,10,Yes,No,0,2,3948,No,No
+S0135,15,Brooklyn,12,Yes,No,0,0,0,Yes,No
+S0136,14,Brooklyn,9,Yes,Yes,14352,1,1007,Yes,No
+S0137,17,Bronx,11,Yes,Yes,4455,1,1039,Yes,No
+S0138,17,Brooklyn,10,Yes,No,0,2,1800,No,No
+S0139,14,Manhattan,9,Yes,No,0,1,1113,No,Yes
+S0140,17,Brooklyn,10,Yes,Yes,13305,2,3774,No,Yes
+S0141,14,Bronx,11,Yes,Yes,5954,2,5778,Yes,Yes
+S0142,16,Queens,11,Yes,No,0,1,2244,No,No
+S0143,19,Bronx,10,Yes,No,0,2,1970,No,No
+S0144,19,Queens,9,Yes,No,0,1,1891,No,No
+S0145,18,Manhattan,9,Yes,No,0,1,2646,No,Yes
+S0146,15,Brooklyn,10,Yes,No,0,0,0,Yes,Yes
+S0147,17,Staten Island,11,Yes,Yes,2232,0,0,Yes,Yes
+S0148,16,Manhattan,12,Yes,No,0,1,2760,Yes,No
+S0149,16,Bronx,12,Yes,No,0,0,0,Yes,Yes
+S0150,14,Manhattan,9,Yes,No,0,2,2966,No,No
+S0151,18,Queens,12,Yes,Yes,8136,1,625,No,No
+S0152,15,Staten Island,11,Yes,No,0,1,1276,No,No
+S0153,18,Staten Island,11,Yes,Yes,9356,0,0,Yes,No
+S0154,19,Queens,10,Yes,Yes,6871,1,1523,Yes,Yes
+S0155,14,Manhattan,12,Yes,Yes,4405,2,5818,No,No
+S0156,19,Brooklyn,9,Yes,No,0,1,2085,No,Yes
+S0157,17,Staten Island,9,Yes,No,0,1,1225,Yes,Yes
+S0158,17,Brooklyn,9,Yes,No,0,2,5086,Yes,No
+S0159,16,Staten Island,11,Yes,Yes,9651,0,0,Yes,No
+S0160,14,Brooklyn,10,Yes,Yes,6535,2,3730,Yes,Yes
+S0161,15,Brooklyn,11,Yes,Yes,10768,0,0,No,Yes
+S0162,15,Bronx,11,Yes,No,0,1,2431,No,No
+S0163,17,Manhattan,9,Yes,Yes,6766,0,0,Yes,Yes
+S0164,15,Queens,12,Yes,Yes,3844,0,0,No,No
+S0165,17,Staten Island,12,Yes,No,0,0,0,Yes,Yes
+S0166,18,Brooklyn,12,Yes,No,0,0,0,No,Yes
+S0167,18,Staten Island,11,Yes,Yes,4451,2,3828,Yes,No
+S0168,16,Bronx,10,Yes,No,0,1,2602,Yes,No
+S0169,15,Bronx,11,Yes,Yes,10022,0,0,Yes,No
+S0170,14,Brooklyn,11,Yes,Yes,4547,0,0,No,Yes
+S0171,15,Staten Island,9,Yes,No,0,0,0,Yes,Yes
+S0172,14,Bronx,10,Yes,No,0,2,2014,Yes,No
+S0173,17,Manhattan,10,Yes,No,0,1,2008,Yes,No
+S0174,17,Bronx,9,Yes,Yes,13487,0,0,No,Yes
+S0175,14,Brooklyn,10,Yes,Yes,12166,1,1275,Yes,Yes
+S0176,16,Brooklyn,10,Yes,Yes,4960,2,5784,Yes,No
+S0177,14,Bronx,9,Yes,No,0,1,1675,Yes,Yes
+S0178,14,Brooklyn,12,Yes,No,0,0,0,No,Yes
+S0179,18,Brooklyn,12,Yes,No,0,0,0,No,Yes
+S0180,14,Brooklyn,9,Yes,Yes,6225,2,2692,No,Yes
+S0181,14,Staten Island,10,Yes,Yes,9427,1,1007,Yes,No
+S0182,19,Brooklyn,9,Yes,No,0,2,1236,No,Yes
+S0183,19,Staten Island,9,Yes,No,0,1,1700,Yes,No
+S0184,18,Staten Island,10,Yes,No,0,0,0,Yes,Yes
+S0185,16,Bronx,10,Yes,No,0,1,1348,Yes,No
+S0186,18,Staten Island,11,Yes,Yes,14705,0,0,Yes,Yes
+S0187,14,Staten Island,10,Yes,Yes,10201,2,3552,Yes,No
+S0188,16,Manhattan,12,Yes,Yes,12705,2,1160,No,No
+S0189,17,Queens,11,Yes,No,0,2,3248,Yes,No
+S0190,19,Brooklyn,12,Yes,Yes,4039,0,0,Yes,Yes
+S0191,19,Queens,10,Yes,Yes,5033,0,0,No,Yes
+S0192,15,Manhattan,12,Yes,Yes,9847,0,0,Yes,Yes
+S0193,17,Manhattan,9,Yes,No,0,2,2850,Yes,No
+S0194,18,Staten Island,12,Yes,No,0,0,0,Yes,No
+S0195,15,Manhattan,11,Yes,No,0,1,803,No,No
+S0196,14,Staten Island,9,Yes,Yes,11535,2,5358,No,Yes
+S0197,14,Bronx,11,Yes,No,0,0,0,Yes,Yes
+S0198,16,Queens,10,Yes,Yes,14805,0,0,No,No
+S0199,16,Brooklyn,9,Yes,Yes,10591,2,3084,No,No
+S0200,17,Manhattan,9,Yes,No,0,1,1438,No,No
+S0201,14,Bronx,9,Yes,Yes,5493,1,2985,Yes,No
+S0202,16,Staten Island,9,Yes,No,0,2,4488,No,No
+S0203,16,Queens,9,Yes,Yes,11904,1,708,No,No
+S0204,19,Manhattan,11,Yes,No,0,1,2659,Yes,No
+S0205,17,Manhattan,11,Yes,Yes,7206,0,0,No,Yes
+S0206,19,Bronx,10,Yes,No,0,2,5674,Yes,Yes
+S0207,17,Manhattan,9,Yes,No,0,2,3580,No,No
+S0208,18,Brooklyn,12,Yes,Yes,11837,2,3456,Yes,Yes
+S0209,18,Queens,10,Yes,No,0,2,2702,No,Yes
+S0210,18,Brooklyn,10,Yes,No,0,1,1364,No,No
+S0211,18,Brooklyn,12,Yes,Yes,7453,1,1414,No,Yes
+S0212,15,Staten Island,10,Yes,No,0,0,0,No,Yes
+S0213,18,Bronx,10,Yes,Yes,5308,1,1340,No,No
+S0214,15,Staten Island,11,Yes,No,0,1,2404,Yes,No
+S0215,15,Bronx,9,Yes,No,0,2,2692,No,No
+S0216,17,Bronx,9,Yes,No,0,0,0,Yes,No
+S0217,19,Manhattan,10,Yes,Yes,10278,1,2741,No,Yes
+S0218,15,Manhattan,9,Yes,Yes,13777,2,5276,Yes,Yes
+S0219,19,Queens,11,Yes,No,0,0,0,No,Yes
+S0220,16,Queens,9,Yes,No,0,2,2636,No,Yes
+S0221,19,Bronx,11,Yes,Yes,13303,0,0,Yes,Yes
+S0222,19,Brooklyn,12,Yes,No,0,1,2019,No,No
+S0223,14,Queens,12,Yes,Yes,6186,1,2947,Yes,No
+S0224,16,Staten Island,11,Yes,No,0,1,2512,No,Yes
+S0225,17,Queens,9,Yes,No,0,1,2298,No,Yes
+S0226,14,Manhattan,12,Yes,Yes,13623,1,1802,No,Yes
+S0227,15,Staten Island,11,Yes,No,0,2,1898,Yes,Yes
+S0228,15,Queens,11,Yes,No,0,2,4968,Yes,Yes
+S0229,19,Manhattan,10,Yes,Yes,10213,0,0,Yes,Yes
+S0230,14,Brooklyn,10,Yes,Yes,7318,1,2798,Yes,No
+S0231,16,Staten Island,9,Yes,Yes,11395,1,2477,No,Yes
+S0232,14,Bronx,11,Yes,Yes,7512,2,2898,Yes,No
+S0233,14,Queens,11,Yes,No,0,0,0,No,No
+S0234,19,Brooklyn,9,Yes,Yes,9296,0,0,No,Yes
+S0235,19,Bronx,9,Yes,No,0,0,0,Yes,Yes
+S0236,15,Staten Island,12,Yes,No,0,1,2791,Yes,Yes
+S0237,19,Staten Island,10,Yes,Yes,8226,1,594,No,No
+S0238,18,Manhattan,10,Yes,Yes,12668,2,5346,No,Yes
+S0239,17,Staten Island,12,Yes,Yes,5933,0,0,No,Yes
+S0240,14,Manhattan,12,Yes,No,0,0,0,Yes,No
+S0241,16,Brooklyn,12,Yes,Yes,12084,2,4200,No,Yes
+S0242,18,Staten Island,9,Yes,Yes,6074,1,2258,Yes,Yes
+S0243,16,Staten Island,11,Yes,No,0,2,5780,No,Yes
+S0244,19,Queens,11,Yes,Yes,11268,2,2298,No,Yes
+S0245,19,Staten Island,9,Yes,No,0,1,2818,No,No
+S0246,16,Bronx,9,Yes,No,0,0,0,No,No
+S0247,17,Staten Island,9,Yes,Yes,5801,0,0,Yes,No
+S0248,16,Queens,12,Yes,Yes,14281,1,2041,No,No
+S0249,19,Bronx,10,Yes,No,0,0,0,Yes,Yes
+S0250,19,Queens,9,Yes,Yes,12562,0,0,No,Yes
+S0251,16,Brooklyn,9,Yes,No,0,1,1317,Yes,No
+S0252,16,Queens,11,Yes,No,0,0,0,Yes,Yes
+S0253,14,Staten Island,12,Yes,Yes,7834,2,3168,No,No
+S0254,17,Bronx,9,Yes,No,0,1,2156,Yes,Yes
+S0255,19,Queens,10,Yes,Yes,9054,2,1590,Yes,No
+S0256,19,Manhattan,12,Yes,Yes,9676,2,3708,No,No
+S0257,16,Brooklyn,9,Yes,Yes,5988,0,0,Yes,Yes
+S0258,19,Queens,11,Yes,No,0,2,3408,No,Yes
+S0259,19,Queens,10,Yes,No,0,0,0,No,No
+S0260,16,Manhattan,12,Yes,Yes,9592,2,4142,No,No
+S0261,15,Staten Island,12,Yes,Yes,13751,1,2307,No,No
+S0262,19,Staten Island,9,Yes,No,0,0,0,Yes,Yes
+S0263,18,Bronx,12,Yes,Yes,11337,0,0,Yes,Yes
+S0264,17,Brooklyn,12,Yes,Yes,4426,2,5752,No,No
+S0265,19,Brooklyn,10,Yes,Yes,10597,2,1512,Yes,Yes
+S0266,15,Staten Island,9,Yes,No,0,1,1952,Yes,Yes
+S0267,18,Staten Island,9,Yes,No,0,2,2230,No,No
+S0268,17,Brooklyn,11,Yes,Yes,6302,2,1250,No,No
+S0269,15,Brooklyn,12,Yes,No,0,2,5184,No,No
+S0270,19,Bronx,11,Yes,No,0,0,0,No,No
+S0271,15,Brooklyn,11,Yes,Yes,13683,2,3922,No,No
+S0272,14,Staten Island,10,Yes,Yes,12595,2,2104,No,Yes
+S0273,19,Staten Island,11,Yes,Yes,5918,0,0,No,No
+S0274,16,Brooklyn,11,Yes,No,0,0,0,Yes,No
+S0275,19,Queens,10,Yes,Yes,6137,2,4776,Yes,Yes
+S0276,14,Manhattan,12,Yes,No,0,0,0,Yes,No
+S0277,19,Brooklyn,11,Yes,Yes,11922,1,2541,Yes,Yes
+S0278,18,Brooklyn,11,Yes,Yes,6938,1,2039,Yes,Yes
+S0279,19,Bronx,9,Yes,No,0,1,1014,Yes,No
+S0280,16,Queens,11,Yes,Yes,3921,2,4886,No,Yes
+S0281,18,Queens,9,Yes,Yes,7864,1,1566,No,Yes
+S0282,17,Manhattan,9,Yes,No,0,2,2768,Yes,Yes
+S0283,14,Manhattan,12,Yes,No,0,2,5104,No,No
+S0284,16,Bronx,12,Yes,Yes,6160,0,0,Yes,Yes
+S0285,18,Staten Island,12,Yes,No,0,1,2663,Yes,Yes
+S0286,14,Manhattan,10,Yes,No,0,2,5656,No,Yes
+S0287,17,Bronx,12,Yes,No,0,1,1981,No,Yes
+S0288,19,Bronx,12,Yes,No,0,2,3444,Yes,Yes
+S0289,17,Staten Island,9,Yes,Yes,9787,1,2905,Yes,No
+S0290,18,Brooklyn,11,Yes,No,0,2,5708,Yes,Yes
+S0291,19,Brooklyn,9,Yes,No,0,2,3318,No,No
+S0292,15,Queens,12,Yes,Yes,12388,0,0,Yes,Yes
+S0293,15,Brooklyn,10,Yes,Yes,13764,2,2598,No,Yes
+S0294,14,Brooklyn,11,Yes,Yes,9828,2,3822,Yes,Yes
+S0295,19,Staten Island,11,Yes,No,0,2,4662,No,Yes
+S0296,16,Bronx,11,Yes,Yes,8733,2,3148,Yes,No
+S0297,14,Queens,9,Yes,Yes,2077,1,2456,No,Yes
+S0298,17,Brooklyn,12,Yes,No,0,2,5114,Yes,Yes
+S0299,16,Bronx,11,Yes,Yes,9281,0,0,Yes,No
+S0300,19,Queens,12,Yes,No,0,1,1911,No,No
+S0301,17,Manhattan,10,Yes,No,0,1,2390,No,Yes
+S0302,16,Queens,10,Yes,Yes,12184,2,5654,Yes,No
+S0303,14,Manhattan,11,Yes,No,0,1,2871,Yes,Yes
+S0304,14,Manhattan,10,Yes,No,0,2,2368,Yes,Yes
+S0305,19,Bronx,12,Yes,Yes,7415,0,0,No,No
+S0306,15,Bronx,11,Yes,Yes,9439,1,1733,Yes,No
+S0307,17,Manhattan,11,Yes,No,0,0,0,Yes,Yes
+S0308,16,Brooklyn,11,Yes,No,0,2,2936,Yes,Yes
+S0309,16,Staten Island,9,Yes,Yes,2133,0,0,Yes,No
+S0310,14,Queens,12,Yes,Yes,9939,2,1300,Yes,No
+S0311,19,Staten Island,12,Yes,No,0,2,4756,Yes,Yes
+S0312,14,Manhattan,11,Yes,No,0,1,1576,Yes,No
+S0313,16,Brooklyn,11,Yes,No,0,0,0,No,Yes
+S0314,18,Queens,10,Yes,No,0,1,2928,No,Yes
+S0315,15,Staten Island,10,Yes,No,0,1,1328,Yes,No
+S0316,14,Queens,10,Yes,No,0,2,2716,No,Yes
+S0317,15,Brooklyn,11,Yes,No,0,1,2595,No,No
+S0318,19,Bronx,12,Yes,Yes,11711,2,2640,No,Yes
+S0319,15,Queens,11,Yes,No,0,2,1054,Yes,No
+S0320,19,Brooklyn,10,Yes,No,0,0,0,Yes,Yes
+S0321,18,Staten Island,11,Yes,Yes,5552,1,2486,No,No
+S0322,14,Queens,9,Yes,Yes,6970,1,509,Yes,Yes
+S0323,14,Queens,11,Yes,Yes,2382,2,4496,No,Yes
+S0324,15,Manhattan,11,Yes,Yes,11109,1,1896,Yes,No
+S0325,16,Brooklyn,9,Yes,No,0,1,2937,No,No
+S0326,19,Manhattan,11,Yes,Yes,4696,0,0,No,Yes
+S0327,18,Brooklyn,10,Yes,Yes,4447,1,1179,No,Yes
+S0328,14,Queens,11,Yes,Yes,4458,1,862,Yes,No
+S0329,15,Bronx,9,Yes,Yes,9002,2,4268,Yes,No
+S0330,15,Queens,12,Yes,No,0,2,3672,No,No
+S0331,15,Manhattan,9,Yes,No,0,0,0,Yes,No
+S0332,19,Staten Island,9,Yes,Yes,14940,2,2514,Yes,No
+S0333,16,Brooklyn,12,Yes,Yes,7062,2,4028,Yes,Yes
+S0334,15,Staten Island,12,Yes,Yes,9394,1,807,No,No
+S0335,16,Staten Island,9,Yes,Yes,6297,2,3090,Yes,Yes
+S0336,15,Brooklyn,10,Yes,No,0,1,976,No,No
+S0337,19,Bronx,9,Yes,No,0,1,2869,No,Yes
+S0338,15,Staten Island,11,Yes,No,0,1,2952,No,No
+S0339,16,Queens,10,Yes,No,0,2,5474,Yes,No
+S0340,15,Manhattan,9,Yes,No,0,1,1699,Yes,No
+S0341,17,Manhattan,12,Yes,Yes,9940,0,0,Yes,No
+S0342,19,Manhattan,9,Yes,No,0,0,0,No,Yes
+S0343,19,Bronx,10,Yes,No,0,1,2213,No,Yes
+S0344,19,Staten Island,12,Yes,No,0,2,5504,Yes,Yes
+S0345,17,Bronx,12,Yes,No,0,0,0,No,No
+S0346,16,Queens,11,Yes,Yes,11038,1,1681,No,Yes
+S0347,18,Bronx,10,Yes,Yes,6908,2,2122,No,Yes
+S0348,15,Queens,11,Yes,Yes,9339,2,1658,Yes,No
+S0349,17,Queens,12,Yes,Yes,6347,1,2216,Yes,Yes
+S0350,17,Bronx,12,Yes,No,0,2,1240,Yes,Yes
+S0351,14,Brooklyn,9,Yes,No,0,1,954,Yes,No
+S0352,17,Manhattan,11,Yes,No,0,1,2390,No,No
+S0353,14,Staten Island,12,Yes,Yes,11545,2,2582,Yes,Yes
+S0354,14,Bronx,9,Yes,Yes,8450,0,0,Yes,Yes
+S0355,16,Queens,10,Yes,No,0,0,0,No,No
+S0356,17,Queens,12,Yes,Yes,10576,1,1710,Yes,No
+S0357,18,Brooklyn,12,Yes,Yes,10623,2,1942,Yes,Yes
+S0358,16,Queens,9,Yes,No,0,1,2312,No,Yes
+S0359,19,Bronx,11,Yes,Yes,9041,2,5262,No,No
+S0360,14,Staten Island,10,Yes,No,0,1,2904,Yes,No
+S0361,14,Brooklyn,10,Yes,No,0,2,2014,Yes,Yes
+S0362,14,Queens,9,Yes,No,0,2,1772,No,Yes
+S0363,16,Bronx,11,Yes,Yes,12079,0,0,Yes,No
+S0364,14,Manhattan,12,Yes,Yes,7305,2,3854,Yes,Yes
+S0365,19,Brooklyn,11,Yes,Yes,6359,2,1544,No,No
+S0366,14,Queens,9,Yes,Yes,2207,2,3728,Yes,Yes
+S0367,19,Bronx,9,Yes,Yes,12169,0,0,Yes,Yes
+S0368,14,Bronx,10,Yes,No,0,1,1887,No,Yes
+S0369,16,Bronx,11,Yes,No,0,2,1722,Yes,No
+S0370,15,Staten Island,11,Yes,No,0,2,4844,Yes,No
+S0371,17,Staten Island,12,Yes,No,0,2,1722,Yes,Yes
+S0372,18,Staten Island,10,Yes,No,0,2,5652,No,No
+S0373,15,Queens,11,Yes,Yes,2636,0,0,No,Yes
+S0374,14,Brooklyn,11,Yes,Yes,3631,0,0,No,Yes
+S0375,17,Queens,10,Yes,No,0,0,0,Yes,No
+S0376,19,Bronx,11,Yes,No,0,2,2446,No,No
+S0377,16,Staten Island,11,Yes,Yes,10957,1,2887,Yes,No
+S0378,16,Staten Island,10,Yes,Yes,12647,2,5820,Yes,No
+S0379,18,Staten Island,10,Yes,Yes,3148,0,0,No,No
+S0380,17,Bronx,11,Yes,Yes,11759,2,2588,Yes,Yes
+S0381,15,Staten Island,10,Yes,No,0,0,0,No,No
+S0382,17,Bronx,11,Yes,Yes,7510,0,0,Yes,No
+S0383,18,Queens,9,Yes,No,0,0,0,Yes,No
+S0384,17,Brooklyn,10,Yes,Yes,14393,1,1441,Yes,Yes
+S0385,19,Manhattan,11,Yes,No,0,1,653,Yes,No
+S0386,18,Bronx,10,Yes,Yes,7237,2,1016,Yes,Yes
+S0387,19,Bronx,12,Yes,Yes,12282,0,0,No,No
+S0388,15,Brooklyn,9,Yes,Yes,4480,1,857,Yes,No
+S0389,16,Bronx,11,Yes,No,0,2,1222,No,Yes
+S0390,16,Staten Island,9,Yes,No,0,0,0,No,Yes
+S0391,16,Manhattan,12,Yes,Yes,14238,2,4490,No,Yes
+S0392,18,Brooklyn,9,Yes,No,0,1,2273,Yes,Yes
+S0393,19,Manhattan,11,Yes,No,0,1,1312,No,No
+S0394,14,Queens,9,Yes,No,0,0,0,No,No
+S0395,17,Queens,11,Yes,No,0,1,1815,No,No
+S0396,18,Manhattan,9,Yes,Yes,12223,2,1658,Yes,No
+S0397,15,Staten Island,11,Yes,Yes,5894,2,1262,No,No
+S0398,17,Bronx,11,Yes,No,0,1,2036,No,No
+S0399,15,Manhattan,10,Yes,No,0,0,0,No,No
+S0400,18,Queens,9,Yes,Yes,12894,2,4950,Yes,No
+S0401,15,Brooklyn,12,Yes,No,0,0,0,Yes,No
+S0402,17,Manhattan,12,Yes,No,0,0,0,Yes,Yes
+S0403,18,Staten Island,12,Yes,Yes,3835,2,2546,Yes,Yes
+S0404,19,Queens,12,Yes,No,0,0,0,Yes,No
+S0405,18,Staten Island,12,Yes,No,0,1,1527,No,No
+S0406,18,Staten Island,10,Yes,No,0,2,1360,No,No
+S0407,14,Staten Island,11,Yes,No,0,1,1280,No,Yes
+S0408,19,Brooklyn,9,Yes,Yes,2337,2,1820,No,Yes
+S0409,19,Queens,12,Yes,No,0,2,1506,Yes,Yes
+S0410,14,Manhattan,9,Yes,Yes,10769,1,1652,No,Yes
+S0411,18,Queens,11,Yes,No,0,0,0,No,Yes
+S0412,16,Bronx,9,Yes,No,0,2,5944,No,Yes
+S0413,15,Staten Island,11,Yes,Yes,13387,1,2922,Yes,Yes
+S0414,16,Staten Island,10,Yes,Yes,9513,1,1824,Yes,No
+S0415,14,Manhattan,12,Yes,Yes,7477,2,5782,Yes,No
+S0416,15,Bronx,10,Yes,No,0,2,3956,Yes,Yes
+S0417,17,Bronx,11,Yes,Yes,12448,1,1097,No,Yes
+S0418,18,Manhattan,9,Yes,Yes,8388,1,2416,No,Yes
+S0419,17,Brooklyn,9,Yes,No,0,1,2189,Yes,No
+S0420,15,Queens,9,Yes,No,0,1,2523,No,Yes
+S0421,15,Manhattan,11,Yes,Yes,12530,1,808,No,Yes
+S0422,14,Staten Island,11,Yes,No,0,1,2380,No,No
+S0423,19,Brooklyn,12,Yes,No,0,0,0,Yes,No
+S0424,19,Staten Island,11,Yes,No,0,2,5912,No,Yes
+S0425,17,Brooklyn,10,Yes,Yes,11271,1,886,No,No
+S0426,14,Manhattan,12,Yes,No,0,2,5088,No,Yes
+S0427,16,Bronx,10,Yes,Yes,6818,2,2784,No,Yes
+S0428,15,Queens,11,Yes,Yes,12796,0,0,No,No
+S0429,19,Manhattan,10,Yes,No,0,0,0,Yes,No
+S0430,18,Manhattan,12,Yes,No,0,1,2971,Yes,No
+S0431,15,Staten Island,11,Yes,Yes,9215,1,995,No,Yes
+S0432,16,Bronx,9,Yes,No,0,1,1939,No,No
+S0433,19,Manhattan,9,Yes,Yes,5136,2,4432,Yes,No
+S0434,14,Brooklyn,12,Yes,Yes,5094,2,4270,No,Yes
+S0435,18,Manhattan,12,Yes,Yes,3209,0,0,No,No
+S0436,17,Queens,10,Yes,No,0,0,0,No,No
+S0437,14,Manhattan,10,Yes,Yes,6105,2,1540,Yes,Yes
+S0438,15,Staten Island,9,Yes,Yes,9776,2,3976,Yes,No
+S0439,19,Manhattan,12,Yes,Yes,12022,1,2560,No,No
+S0440,17,Bronx,12,Yes,No,0,2,4796,No,Yes
+S0441,19,Queens,10,Yes,No,0,2,5448,No,Yes
+S0442,14,Brooklyn,9,Yes,Yes,13719,0,0,No,Yes
+S0443,17,Bronx,10,Yes,Yes,3325,1,1347,No,Yes
+S0444,15,Brooklyn,9,Yes,Yes,5716,2,2474,No,No
+S0445,18,Queens,12,Yes,Yes,9299,0,0,No,Yes
+S0446,19,Bronx,11,Yes,No,0,0,0,Yes,No
+S0447,18,Staten Island,11,Yes,Yes,6905,2,3396,Yes,Yes
+S0448,14,Staten Island,12,Yes,Yes,12185,2,3706,Yes,Yes
+S0449,19,Brooklyn,12,Yes,No,0,0,0,No,No
+S0450,19,Queens,11,Yes,Yes,4948,1,1342,Yes,Yes
+S0451,15,Staten Island,12,Yes,Yes,4531,2,4218,No,No
+S0452,18,Bronx,9,Yes,No,0,0,0,Yes,No
+S0453,14,Manhattan,12,Yes,No,0,0,0,No,Yes
+S0454,18,Brooklyn,9,Yes,No,0,2,2728,Yes,No
+S0455,19,Brooklyn,9,Yes,No,0,2,5478,No,No
+S0456,16,Brooklyn,10,Yes,No,0,1,2350,No,Yes
+S0457,14,Manhattan,11,Yes,Yes,10989,1,1588,Yes,No
+S0458,18,Brooklyn,12,Yes,No,0,1,1089,Yes,No
+S0459,17,Queens,9,Yes,Yes,9735,1,1657,No,Yes
+S0460,19,Manhattan,12,Yes,No,0,2,3496,Yes,No
+S0461,14,Staten Island,12,Yes,No,0,1,2297,Yes,Yes
+S0462,19,Staten Island,10,Yes,Yes,12885,0,0,Yes,Yes
+S0463,15,Bronx,9,Yes,No,0,0,0,No,No
+S0464,15,Manhattan,11,Yes,No,0,2,5926,Yes,Yes
+S0465,14,Manhattan,9,Yes,No,0,1,2763,No,Yes
+S0466,17,Queens,12,Yes,Yes,14876,1,868,Yes,Yes
+S0467,14,Staten Island,9,Yes,No,0,0,0,Yes,Yes
+S0468,18,Brooklyn,12,Yes,No,0,1,2668,Yes,No
+S0469,18,Manhattan,10,Yes,Yes,2739,2,2932,Yes,Yes
+S0470,16,Manhattan,9,Yes,No,0,1,1981,Yes,Yes
+S0471,16,Staten Island,10,Yes,No,0,2,3520,Yes,No
+S0472,16,Bronx,9,Yes,No,0,1,2605,Yes,Yes
+S0473,19,Bronx,12,Yes,No,0,1,957,No,No
+S0474,16,Brooklyn,11,Yes,Yes,2901,2,5326,Yes,Yes
+S0475,16,Staten Island,11,Yes,No,0,1,1546,Yes,No
+S0476,16,Bronx,10,Yes,Yes,3570,2,2712,Yes,No
+S0477,17,Manhattan,9,Yes,No,0,2,1794,Yes,Yes
+S0478,16,Manhattan,9,Yes,Yes,5669,2,4268,No,Yes
+S0479,15,Staten Island,9,Yes,Yes,4237,2,5478,Yes,No
+S0480,15,Manhattan,10,Yes,Yes,10100,2,5012,Yes,No
+S0481,18,Brooklyn,9,Yes,No,0,2,2942,Yes,Yes
+S0482,18,Bronx,11,Yes,No,0,2,4372,No,Yes
+S0483,14,Bronx,12,Yes,Yes,2586,0,0,Yes,Yes
+S0484,17,Staten Island,11,Yes,Yes,10881,1,1181,Yes,Yes
+S0485,19,Brooklyn,11,Yes,Yes,14202,1,2835,No,No
+S0486,19,Queens,10,Yes,Yes,12879,0,0,Yes,Yes
+S0487,14,Manhattan,12,Yes,Yes,14772,1,2805,Yes,No
+S0488,16,Brooklyn,9,Yes,No,0,1,1927,Yes,Yes
+S0489,19,Bronx,10,Yes,No,0,0,0,No,No
+S0490,14,Bronx,11,Yes,No,0,0,0,Yes,Yes
+S0491,15,Brooklyn,12,Yes,Yes,8764,2,5012,Yes,No
+S0492,19,Brooklyn,11,Yes,Yes,9025,2,1754,Yes,No
+S0493,18,Staten Island,12,Yes,No,0,0,0,No,No
+S0494,18,Brooklyn,12,Yes,Yes,2102,1,544,No,Yes
+S0495,14,Queens,11,Yes,Yes,6001,0,0,Yes,No
+S0496,16,Staten Island,10,Yes,Yes,9244,2,3458,Yes,Yes
+S0497,18,Bronx,11,Yes,Yes,3414,2,2886,Yes,No
+S0498,14,Queens,12,Yes,Yes,9924,1,2051,Yes,Yes
+S0499,16,Brooklyn,11,Yes,Yes,4398,0,0,Yes,Yes
+S0500,19,Bronx,11,Yes,Yes,3115,0,0,No,No

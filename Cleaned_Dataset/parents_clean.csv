@@ -1,0 +1,501 @@
+id,age,school_location,highest_education,working,current_salary,credit_cards,credit_limit,pay_full_balance,pay_min_balance,invalid_age
+P0001,31,Manhattan,High School,False,0,2,3764,True,False,False
+P0002,49,Manhattan,High School,True,38851,2,11190,False,True,False
+P0003,38,Brooklyn,Bachelor,True,87581,4,16372,True,True,False
+P0004,48,Bronx,High School,True,36079,5,10820,True,True,False
+P0005,46,Bronx,Masters,False,0,2,9688,True,False,False
+P0006,49,Staten Island,Bachelor,True,83822,4,24928,False,True,False
+P0007,53,Staten Island,Bachelor,False,0,4,25904,False,False,False
+P0008,60,Brooklyn,Doctorate,True,77567,0,0,False,False,False
+P0009,38,Manhattan,Associate,False,0,0,0,False,False,False
+P0010,49,Brooklyn,Some College,True,84499,5,19885,True,False,False
+P0011,42,Bronx,Masters,True,71864,2,10106,True,False,False
+P0012,39,Queens,Masters,False,0,3,21471,False,True,False
+P0013,28,Queens,Bachelor,True,31376,2,15088,False,False,False
+P0014,55,Bronx,High School,True,70474,0,0,False,True,False
+P0015,33,Bronx,High School,False,0,0,0,False,True,False
+P0016,48,Manhattan,Bachelor,True,79205,4,14968,False,False,False
+P0017,29,Queens,Bachelor,True,77036,5,10895,False,True,False
+P0018,33,Brooklyn,Masters,False,0,4,14032,True,False,False
+P0019,52,Manhattan,Some College,False,0,4,7916,True,False,False
+P0020,55,Brooklyn,Doctorate,True,59801,5,5840,False,False,False
+P0021,56,Manhattan,Bachelor,True,40392,4,14644,True,False,False
+P0022,60,Brooklyn,Masters,False,0,1,5670,False,True,False
+P0023,45,Staten Island,Some College,True,88097,2,6334,False,True,False
+P0024,60,Brooklyn,Some College,True,79683,0,0,True,False,False
+P0025,42,Brooklyn,Masters,False,0,0,0,False,True,False
+P0026,36,Bronx,Bachelor,False,0,0,0,False,False,False
+P0027,49,Bronx,Some College,True,69960,5,5240,False,False,False
+P0028,35,Brooklyn,Associate,False,0,2,12960,False,False,False
+P0029,50,Queens,Bachelor,False,0,1,7721,True,False,False
+P0030,31,Bronx,Bachelor,False,0,1,5579,False,False,False
+P0031,32,Manhattan,High School,False,0,4,30860,False,True,False
+P0032,52,Brooklyn,Masters,False,0,2,3760,False,False,False
+P0033,43,Bronx,Associate,False,0,4,22724,False,True,False
+P0034,57,Staten Island,Masters,False,0,2,2798,True,True,False
+P0035,29,Bronx,Doctorate,False,0,5,10400,False,True,False
+P0036,58,Staten Island,Some College,False,0,2,5618,True,False,False
+P0037,60,Staten Island,Associate,True,51012,5,20830,True,True,False
+P0038,44,Manhattan,Some College,False,0,2,8962,True,True,False
+P0039,59,Queens,Some College,True,47658,4,9436,True,False,False
+P0040,59,Bronx,Some College,False,0,4,7016,True,False,False
+P0041,45,Queens,Masters,True,71647,3,12987,False,True,False
+P0042,31,Staten Island,Bachelor,False,0,4,15680,True,False,False
+P0043,36,Queens,Some College,True,32461,1,2705,True,False,False
+P0044,29,Brooklyn,Bachelor,False,0,4,4980,True,True,False
+P0045,55,Manhattan,Some College,False,0,0,0,False,False,False
+P0046,41,Staten Island,High School,False,0,1,4816,True,False,False
+P0047,42,Staten Island,Doctorate,False,0,3,16773,True,False,False
+P0048,32,Bronx,High School,False,0,1,4896,True,True,False
+P0049,35,Bronx,Associate,True,59165,4,15564,False,False,False
+P0050,41,Bronx,High School,True,63326,0,0,False,True,False
+P0051,41,Bronx,Some College,False,0,1,4892,True,True,False
+P0052,38,Brooklyn,Associate,True,36436,1,2794,False,False,False
+P0053,40,Bronx,High School,True,39941,0,0,False,True,False
+P0054,36,Brooklyn,Associate,False,0,1,7692,True,True,False
+P0055,55,Manhattan,Doctorate,True,35859,5,5390,False,False,False
+P0056,53,Manhattan,Some College,True,33798,4,6116,True,True,False
+P0057,46,Queens,Some College,True,81444,4,29144,False,False,False
+P0058,51,Manhattan,Doctorate,True,85476,3,3816,False,False,False
+P0059,48,Brooklyn,Associate,True,72375,2,3308,False,True,False
+P0060,48,Bronx,High School,True,56153,5,32785,True,True,False
+P0061,41,Manhattan,Bachelor,False,0,2,12706,True,False,False
+P0062,29,Manhattan,Doctorate,True,80093,5,32540,True,True,False
+P0063,51,Queens,High School,True,76822,4,7320,False,True,False
+P0064,32,Manhattan,High School,False,0,2,4130,False,False,False
+P0065,33,Staten Island,Associate,True,73662,4,7960,False,False,False
+P0066,47,Bronx,Some College,True,36132,0,0,True,False,False
+P0067,52,Manhattan,Doctorate,True,83757,1,4173,True,False,False
+P0068,41,Queens,High School,False,0,1,7577,True,True,False
+P0069,45,Bronx,Some College,False,0,2,3062,True,True,False
+P0070,53,Manhattan,Masters,True,71819,5,27265,True,False,False
+P0071,47,Staten Island,Masters,False,0,0,0,True,False,False
+P0072,46,Queens,Bachelor,True,62603,0,0,False,True,False
+P0073,37,Queens,Doctorate,True,66036,1,7793,True,False,False
+P0074,40,Bronx,Masters,False,0,5,26905,False,True,False
+P0075,41,Brooklyn,Bachelor,True,65057,2,13490,True,True,False
+P0076,30,Queens,Doctorate,True,76787,0,0,False,False,False
+P0077,52,Manhattan,Doctorate,True,72134,5,21575,False,True,False
+P0078,33,Brooklyn,Some College,True,73025,5,10565,False,False,False
+P0079,60,Bronx,Doctorate,False,0,2,8732,True,True,False
+P0080,28,Staten Island,Masters,True,64061,4,25752,True,False,False
+P0081,43,Staten Island,Bachelor,True,54357,2,15238,False,False,False
+P0082,46,Staten Island,Masters,False,0,1,2385,True,False,False
+P0083,31,Staten Island,High School,False,0,2,14358,False,True,False
+P0084,34,Staten Island,High School,True,67605,3,6336,True,False,False
+P0085,42,Staten Island,Bachelor,False,0,2,11906,False,False,False
+P0086,49,Bronx,Some College,True,36692,5,34190,True,True,False
+P0087,51,Brooklyn,Some College,True,82903,5,11850,False,True,False
+P0088,43,Staten Island,Doctorate,True,80591,3,15291,True,False,False
+P0089,37,Manhattan,Associate,False,0,1,1547,False,False,False
+P0090,53,Manhattan,High School,False,0,3,20133,True,False,False
+P0091,56,Bronx,High School,True,32490,5,19445,False,False,False
+P0092,43,Staten Island,Doctorate,False,0,5,36480,False,True,False
+P0093,30,Queens,Some College,False,0,1,7682,False,False,False
+P0094,28,Manhattan,Doctorate,True,47640,2,10918,False,True,False
+P0095,50,Queens,High School,True,66595,1,5236,True,False,False
+P0096,60,Bronx,Bachelor,False,0,0,0,True,True,False
+P0097,50,Queens,Associate,False,0,5,25000,True,False,False
+P0098,32,Manhattan,Masters,False,0,0,0,True,False,False
+P0099,33,Brooklyn,Associate,True,42453,0,0,True,False,False
+P0100,56,Bronx,Bachelor,True,57172,0,0,True,False,False
+P0101,60,Bronx,Bachelor,False,0,2,7720,True,False,False
+P0102,39,Brooklyn,High School,False,0,3,15288,False,True,False
+P0103,41,Manhattan,Associate,False,0,1,3619,False,False,False
+P0104,42,Staten Island,High School,False,0,1,2703,False,True,False
+P0105,58,Staten Island,Some College,False,0,1,2612,False,False,False
+P0106,49,Bronx,Doctorate,False,0,3,22842,False,False,False
+P0107,46,Brooklyn,Doctorate,False,0,3,5421,False,False,False
+P0108,36,Queens,High School,True,75623,3,22413,False,False,False
+P0109,43,Manhattan,Some College,True,89509,5,22090,True,False,False
+P0110,32,Manhattan,Bachelor,True,41025,2,13462,True,True,False
+P0111,47,Bronx,Some College,True,59765,2,12106,True,True,False
+P0112,46,Queens,Masters,True,79162,2,14580,True,False,False
+P0113,29,Queens,Some College,False,0,4,25816,True,False,False
+P0114,30,Brooklyn,Some College,True,52769,1,1684,True,False,False
+P0115,55,Queens,High School,True,69718,5,14705,True,False,False
+P0116,37,Queens,Doctorate,False,0,1,4691,True,False,False
+P0117,53,Brooklyn,Masters,False,0,2,9096,False,True,False
+P0118,37,Queens,Some College,False,0,5,32525,False,True,False
+P0119,40,Queens,Masters,True,45230,3,21303,True,True,False
+P0120,47,Queens,Doctorate,True,62692,5,36380,False,True,False
+P0121,42,Staten Island,Bachelor,True,81811,2,6120,False,False,False
+P0122,43,Queens,Masters,True,42460,0,0,True,False,False
+P0123,60,Manhattan,Bachelor,True,42157,3,10941,True,False,False
+P0124,47,Brooklyn,Bachelor,True,39268,2,7474,True,False,False
+P0125,57,Manhattan,High School,False,0,3,11619,False,True,False
+P0126,42,Manhattan,Doctorate,False,0,2,11406,True,True,False
+P0127,28,Manhattan,Associate,False,0,3,12519,True,True,False
+P0128,43,Queens,Doctorate,False,0,1,6907,False,True,False
+P0129,43,Bronx,Associate,False,0,1,3116,False,False,False
+P0130,55,Brooklyn,Doctorate,True,61115,1,6520,True,True,False
+P0131,50,Bronx,Doctorate,False,0,5,5150,False,False,False
+P0132,57,Brooklyn,Some College,True,47007,1,7581,False,True,False
+P0133,59,Queens,Doctorate,True,45856,4,8104,True,False,False
+P0134,53,Staten Island,Bachelor,True,55013,4,17740,False,False,False
+P0135,36,Brooklyn,Some College,False,0,5,17375,True,False,False
+P0136,38,Bronx,Associate,False,0,4,28352,False,True,False
+P0137,31,Queens,Some College,False,0,3,8628,True,False,False
+P0138,30,Staten Island,Masters,False,0,1,2581,True,True,False
+P0139,32,Brooklyn,Masters,False,0,4,24528,False,False,False
+P0140,40,Manhattan,Bachelor,True,63841,4,10996,True,True,False
+P0141,40,Manhattan,Associate,False,0,2,4244,False,False,False
+P0142,36,Queens,Some College,True,54387,5,14525,False,True,False
+P0143,56,Brooklyn,Doctorate,True,54244,4,28832,True,False,False
+P0144,49,Brooklyn,Some College,True,83971,2,12516,False,True,False
+P0145,56,Staten Island,Doctorate,False,0,1,5823,False,False,False
+P0146,58,Staten Island,Doctorate,False,0,5,24885,False,False,False
+P0147,38,Bronx,Bachelor,True,72322,1,2181,False,True,False
+P0148,51,Bronx,Doctorate,False,0,5,13640,True,False,False
+P0149,29,Queens,Doctorate,True,41216,4,8160,False,True,False
+P0150,55,Queens,Masters,False,0,3,21399,True,True,False
+P0151,32,Staten Island,Doctorate,True,89585,5,11550,True,True,False
+P0152,59,Manhattan,Associate,True,74043,3,12762,True,False,False
+P0153,52,Queens,Masters,False,0,1,3681,True,False,False
+P0154,30,Queens,Bachelor,False,0,3,22212,True,True,False
+P0155,59,Brooklyn,Masters,True,56307,0,0,True,True,False
+P0156,36,Manhattan,Doctorate,True,87702,2,5964,True,True,False
+P0157,56,Brooklyn,High School,True,63218,1,4907,False,True,False
+P0158,38,Bronx,Doctorate,False,0,4,25960,True,True,False
+P0159,55,Brooklyn,Bachelor,True,73261,5,19375,True,True,False
+P0160,56,Staten Island,Masters,True,83803,4,8584,True,True,False
+P0161,43,Queens,High School,False,0,4,14040,True,True,False
+P0162,43,Brooklyn,Doctorate,False,0,2,7944,True,True,False
+P0163,60,Manhattan,High School,True,76027,5,34015,False,True,False
+P0164,53,Queens,Associate,False,0,3,18192,True,False,False
+P0165,59,Brooklyn,High School,True,84819,0,0,True,False,False
+P0166,53,Queens,Masters,True,66006,5,32170,True,False,False
+P0167,37,Queens,Doctorate,True,70831,4,25004,False,False,False
+P0168,32,Bronx,High School,True,47988,4,6528,False,False,False
+P0169,57,Manhattan,High School,True,60447,5,10645,False,False,False
+P0170,59,Staten Island,Associate,True,43005,1,7418,False,False,False
+P0171,32,Brooklyn,Bachelor,True,59196,3,8766,False,False,False
+P0172,48,Staten Island,Masters,False,0,5,27535,True,True,False
+P0173,56,Queens,Some College,False,0,3,6408,False,True,False
+P0174,45,Queens,Some College,True,36497,4,31476,False,False,False
+P0175,36,Manhattan,Doctorate,False,0,2,3294,True,True,False
+P0176,53,Manhattan,Bachelor,True,47165,1,3408,False,True,False
+P0177,57,Brooklyn,Some College,True,87165,5,11900,False,True,False
+P0178,48,Queens,Associate,True,56457,2,15468,True,False,False
+P0179,56,Queens,High School,False,0,4,24224,True,True,False
+P0180,56,Bronx,Some College,False,0,2,6904,True,True,False
+P0181,56,Queens,High School,True,53873,2,15796,True,False,False
+P0182,32,Queens,Bachelor,True,31450,4,8840,True,True,False
+P0183,39,Staten Island,Masters,True,33880,0,0,True,False,False
+P0184,58,Staten Island,Masters,False,0,1,6683,False,False,False
+P0185,34,Brooklyn,Doctorate,False,0,1,6201,False,False,False
+P0186,60,Staten Island,High School,True,41359,1,3394,True,False,False
+P0187,29,Bronx,Some College,False,0,4,20284,False,False,False
+P0188,37,Brooklyn,Some College,False,0,5,18320,True,True,False
+P0189,51,Brooklyn,Some College,False,0,3,19230,False,True,False
+P0190,58,Bronx,Some College,True,86017,3,5958,False,False,False
+P0191,34,Queens,Some College,True,44381,4,29520,True,True,False
+P0192,44,Bronx,Associate,True,68308,0,0,True,False,False
+P0193,44,Bronx,Doctorate,True,30932,2,12924,False,False,False
+P0194,50,Staten Island,Associate,False,0,3,12531,True,True,False
+P0195,33,Bronx,Doctorate,True,53791,1,7012,True,True,False
+P0196,54,Queens,Masters,True,44531,2,12862,False,False,False
+P0197,38,Manhattan,Masters,True,64132,3,16494,True,False,False
+P0198,46,Manhattan,Bachelor,True,72833,0,0,True,False,False
+P0199,33,Manhattan,High School,True,32844,4,20648,False,True,False
+P0200,36,Manhattan,Associate,False,0,4,17612,False,True,False
+P0201,40,Queens,Masters,False,0,3,9042,True,True,False
+P0202,45,Bronx,Masters,False,0,0,0,False,False,False
+P0203,30,Queens,Bachelor,True,88645,5,19975,False,False,False
+P0204,48,Staten Island,Associate,True,37592,5,32565,True,False,False
+P0205,44,Queens,Masters,False,0,5,35055,True,False,False
+P0206,46,Staten Island,Masters,True,87188,2,13262,False,False,False
+P0207,55,Manhattan,Bachelor,False,0,0,0,True,False,False
+P0208,36,Staten Island,Associate,False,0,0,0,False,False,False
+P0209,35,Brooklyn,Some College,False,0,2,4366,False,True,False
+P0210,41,Manhattan,High School,False,0,0,0,False,True,False
+P0211,56,Queens,Masters,True,33932,1,5284,True,True,False
+P0212,30,Brooklyn,Masters,True,81015,0,0,True,False,False
+P0213,30,Staten Island,Doctorate,True,61338,3,11475,True,False,False
+P0214,31,Queens,Bachelor,True,86299,4,8052,False,True,False
+P0215,32,Brooklyn,Masters,True,52982,1,6552,False,False,False
+P0216,57,Brooklyn,High School,True,34290,5,11805,True,False,False
+P0217,40,Queens,Masters,True,87866,2,11844,True,False,False
+P0218,57,Staten Island,Bachelor,False,0,2,3510,True,False,False
+P0219,59,Queens,High School,False,0,2,10220,True,False,False
+P0220,48,Manhattan,Some College,False,0,0,0,True,False,False
+P0221,33,Bronx,Masters,False,0,4,16196,False,False,False
+P0222,32,Staten Island,Associate,True,42074,3,12984,False,False,False
+P0223,46,Manhattan,Associate,False,0,1,5735,False,False,False
+P0224,52,Brooklyn,Associate,False,0,1,2658,True,True,False
+P0225,49,Staten Island,Doctorate,False,0,5,6540,False,True,False
+P0226,56,Manhattan,High School,True,59687,0,0,False,True,False
+P0227,53,Staten Island,Some College,False,0,1,3292,True,True,False
+P0228,37,Staten Island,High School,False,0,2,10448,True,False,False
+P0229,59,Manhattan,Some College,True,49146,2,4298,False,False,False
+P0230,31,Brooklyn,High School,True,70658,3,22863,True,True,False
+P0231,36,Bronx,Doctorate,True,89517,2,9010,True,False,False
+P0232,31,Brooklyn,Doctorate,True,41341,2,12894,False,False,False
+P0233,50,Staten Island,Associate,False,0,4,19264,False,True,False
+P0234,29,Bronx,Associate,True,43166,5,37830,False,False,False
+P0235,38,Manhattan,Associate,False,0,1,7356,True,True,False
+P0236,49,Manhattan,Some College,False,0,3,15981,False,False,False
+P0237,44,Manhattan,Doctorate,True,33455,5,36870,False,True,False
+P0238,39,Bronx,High School,True,72148,0,0,True,True,False
+P0239,41,Queens,Doctorate,False,0,1,1777,True,True,False
+P0240,28,Staten Island,Masters,True,41237,5,9560,False,True,False
+P0241,40,Bronx,Some College,True,88605,0,0,False,False,False
+P0242,43,Brooklyn,Doctorate,False,0,3,12009,False,True,False
+P0243,31,Brooklyn,Doctorate,False,0,4,21596,False,False,False
+P0244,30,Bronx,Doctorate,False,0,5,20645,True,False,False
+P0245,51,Queens,Bachelor,False,0,4,16032,True,True,False
+P0246,54,Brooklyn,Some College,False,0,0,0,False,False,False
+P0247,60,Queens,Bachelor,False,0,4,25560,False,False,False
+P0248,51,Manhattan,Associate,False,0,4,14620,False,False,False
+P0249,52,Queens,Masters,True,68971,4,4964,True,False,False
+P0250,34,Staten Island,Bachelor,False,0,0,0,False,False,False
+P0251,34,Manhattan,Masters,True,80034,4,13164,False,True,False
+P0252,58,Manhattan,High School,False,0,1,4350,True,True,False
+P0253,54,Brooklyn,Masters,False,0,1,6357,True,True,False
+P0254,44,Bronx,High School,False,0,0,0,True,False,False
+P0255,48,Bronx,Doctorate,True,68269,3,17691,True,False,False
+P0256,43,Manhattan,High School,False,0,4,28280,False,False,False
+P0257,42,Manhattan,Doctorate,True,36654,2,10230,False,False,False
+P0258,46,Queens,Associate,True,38749,3,20172,True,False,False
+P0259,37,Brooklyn,Masters,False,0,0,0,False,True,False
+P0260,43,Bronx,Bachelor,True,34765,1,7961,False,False,False
+P0261,53,Brooklyn,Masters,True,54992,3,14943,False,True,False
+P0262,55,Manhattan,Bachelor,False,0,0,0,False,False,False
+P0263,46,Queens,Some College,False,0,5,25595,False,False,False
+P0264,47,Brooklyn,Bachelor,False,0,3,22797,True,False,False
+P0265,52,Brooklyn,Masters,False,0,0,0,True,True,False
+P0266,35,Manhattan,Some College,True,64888,0,0,True,True,False
+P0267,41,Bronx,Doctorate,True,60194,2,3800,True,False,False
+P0268,56,Queens,High School,True,45293,5,6420,False,True,False
+P0269,28,Manhattan,High School,True,50560,0,0,False,False,False
+P0270,33,Brooklyn,Some College,False,0,5,21205,False,False,False
+P0271,40,Brooklyn,Associate,True,84966,1,6007,True,False,False
+P0272,32,Queens,Doctorate,True,57712,3,20001,False,True,False
+P0273,55,Manhattan,Associate,False,0,4,15128,True,False,False
+P0274,39,Bronx,Associate,False,0,2,7466,True,False,False
+P0275,51,Staten Island,Associate,False,0,3,22368,True,True,False
+P0276,35,Bronx,High School,True,64996,1,2376,False,False,False
+P0277,42,Bronx,Associate,False,0,3,9843,True,False,False
+P0278,49,Bronx,Masters,True,47475,4,31508,True,True,False
+P0279,43,Brooklyn,Masters,True,45082,1,6890,False,True,False
+P0280,58,Brooklyn,Masters,False,0,5,30990,False,True,False
+P0281,44,Staten Island,High School,False,0,2,6018,False,True,False
+P0282,54,Manhattan,Doctorate,False,0,2,5558,False,True,False
+P0283,45,Staten Island,Doctorate,True,39340,2,3922,True,False,False
+P0284,58,Staten Island,Masters,False,0,1,6287,True,True,False
+P0285,58,Staten Island,Doctorate,True,67925,5,5515,True,False,False
+P0286,57,Manhattan,High School,True,58982,0,0,False,True,False
+P0287,48,Bronx,Doctorate,True,57351,5,36105,True,True,False
+P0288,45,Brooklyn,High School,False,0,4,6216,True,False,False
+P0289,44,Staten Island,High School,True,70835,0,0,True,False,False
+P0290,38,Bronx,Associate,True,65005,2,2982,False,False,False
+P0291,28,Queens,Associate,True,86804,3,22485,True,False,False
+P0292,36,Brooklyn,Bachelor,False,0,1,5863,True,True,False
+P0293,52,Staten Island,High School,False,0,5,37420,True,False,False
+P0294,35,Bronx,High School,True,74590,3,20709,True,True,False
+P0295,45,Bronx,Associate,True,81432,4,12304,False,False,False
+P0296,38,Staten Island,Associate,True,80004,0,0,False,True,False
+P0297,41,Bronx,High School,True,71448,2,10602,False,False,False
+P0298,40,Queens,Masters,True,71854,1,7606,True,False,False
+P0299,38,Brooklyn,Masters,True,43390,1,2066,False,True,False
+P0300,43,Staten Island,High School,False,0,0,0,True,True,False
+P0301,58,Brooklyn,Masters,False,0,0,0,True,False,False
+P0302,38,Queens,Bachelor,False,0,3,8235,True,True,False
+P0303,58,Manhattan,Masters,False,0,0,0,True,False,False
+P0304,60,Staten Island,Doctorate,True,89082,3,21510,True,True,False
+P0305,43,Staten Island,Some College,True,62987,1,7489,False,False,False
+P0306,50,Brooklyn,High School,False,0,3,5412,True,False,False
+P0307,48,Queens,Some College,True,82058,4,25960,False,False,False
+P0308,41,Bronx,Masters,True,35872,3,6207,True,False,False
+P0309,58,Brooklyn,Bachelor,True,59469,0,0,True,True,False
+P0310,53,Brooklyn,Masters,False,0,0,0,True,True,False
+P0311,37,Staten Island,Doctorate,False,0,1,5619,False,True,False
+P0312,36,Queens,Associate,True,57005,4,29476,False,True,False
+P0313,29,Queens,High School,True,43991,1,1665,True,True,False
+P0314,56,Queens,Masters,True,56792,1,6046,False,True,False
+P0315,54,Brooklyn,High School,True,34977,2,7882,False,True,False
+P0316,38,Queens,Bachelor,True,65733,2,5132,True,False,False
+P0317,53,Manhattan,Associate,True,36492,4,20468,True,False,False
+P0318,47,Manhattan,Some College,False,0,2,15768,True,True,False
+P0319,47,Manhattan,Associate,False,0,5,27415,False,True,False
+P0320,30,Brooklyn,Masters,True,84722,5,9460,False,False,False
+P0321,33,Staten Island,Some College,True,39562,2,7678,True,False,False
+P0322,41,Bronx,Doctorate,True,68067,2,9184,True,False,False
+P0323,58,Bronx,Some College,True,39219,3,5484,True,False,False
+P0324,50,Brooklyn,Masters,False,0,2,8878,True,False,False
+P0325,60,Bronx,Some College,True,60992,3,22209,True,True,False
+P0326,47,Bronx,Bachelor,False,0,3,17694,False,False,False
+P0327,48,Bronx,Some College,True,84724,5,13010,True,True,False
+P0328,31,Manhattan,Some College,True,80550,3,14730,False,False,False
+P0329,51,Manhattan,Bachelor,False,0,0,0,True,True,False
+P0330,38,Queens,Masters,False,0,4,30216,True,True,False
+P0331,37,Manhattan,Masters,False,0,5,17755,True,True,False
+P0332,43,Staten Island,Masters,False,0,3,5898,False,False,False
+P0333,45,Staten Island,Doctorate,True,33020,5,19940,True,False,False
+P0334,31,Staten Island,Doctorate,False,0,0,0,False,True,False
+P0335,54,Queens,High School,False,0,2,3696,True,False,False
+P0336,45,Bronx,High School,False,0,3,10653,False,True,False
+P0337,28,Staten Island,Doctorate,True,73642,5,9390,True,True,False
+P0338,51,Brooklyn,Associate,False,0,1,2766,False,True,False
+P0339,35,Bronx,Associate,True,58085,1,4618,True,True,False
+P0340,60,Queens,Some College,True,55056,0,0,True,True,False
+P0341,44,Brooklyn,High School,True,71456,2,12966,True,True,False
+P0342,47,Staten Island,Associate,False,0,0,0,True,False,False
+P0343,42,Staten Island,Some College,False,0,3,3918,False,False,False
+P0344,32,Brooklyn,Masters,False,0,2,15508,False,True,False
+P0345,32,Brooklyn,Doctorate,False,0,3,20544,True,True,False
+P0346,52,Queens,Masters,True,88348,0,0,True,False,False
+P0347,35,Manhattan,Associate,True,60045,0,0,False,False,False
+P0348,53,Bronx,High School,False,0,5,12990,True,False,False
+P0349,46,Queens,Masters,False,0,2,13828,True,False,False
+P0350,49,Manhattan,Some College,False,0,5,18535,True,True,False
+P0351,32,Brooklyn,Bachelor,True,67199,4,4448,True,False,False
+P0352,29,Bronx,Some College,False,0,0,0,False,True,False
+P0353,42,Brooklyn,High School,False,0,0,0,True,True,False
+P0354,44,Bronx,Doctorate,False,0,2,9630,True,False,False
+P0355,54,Bronx,Bachelor,False,0,5,29585,False,True,False
+P0356,38,Bronx,Some College,True,47541,3,22554,True,False,False
+P0357,45,Staten Island,Masters,True,32947,5,13355,True,True,False
+P0358,34,Manhattan,Associate,True,46239,3,9402,True,False,False
+P0359,43,Bronx,Masters,True,82195,3,7167,True,True,False
+P0360,30,Queens,Doctorate,True,56713,4,30532,False,False,False
+P0361,33,Queens,Masters,False,0,4,12768,False,True,False
+P0362,51,Staten Island,Bachelor,True,48890,3,10830,True,True,False
+P0363,28,Bronx,Associate,False,0,2,6670,False,False,False
+P0364,30,Brooklyn,Some College,True,42946,2,4848,False,False,False
+P0365,46,Queens,Masters,True,51150,5,35120,False,False,False
+P0366,37,Brooklyn,Associate,False,0,2,14064,False,False,False
+P0367,59,Brooklyn,Some College,False,0,5,10170,True,True,False
+P0368,51,Manhattan,Associate,True,42125,0,0,False,False,False
+P0369,48,Brooklyn,Some College,True,69539,1,7792,False,False,False
+P0370,37,Queens,High School,True,38917,1,4136,True,False,False
+P0371,38,Bronx,High School,False,0,2,2960,False,True,False
+P0372,59,Queens,Associate,False,0,2,13958,True,False,False
+P0373,47,Brooklyn,Some College,False,0,1,5915,False,False,False
+P0374,37,Manhattan,Bachelor,False,0,5,32440,False,True,False
+P0375,47,Bronx,High School,False,0,2,3690,False,False,False
+P0376,32,Queens,Associate,True,48593,3,18891,True,False,False
+P0377,35,Queens,Masters,True,42114,5,7600,True,False,False
+P0378,41,Bronx,Some College,True,32494,3,7326,True,False,False
+P0379,35,Bronx,Bachelor,True,56000,5,7615,False,False,False
+P0380,57,Manhattan,Associate,False,0,1,4856,False,True,False
+P0381,30,Staten Island,Doctorate,True,50339,0,0,True,True,False
+P0382,42,Manhattan,Masters,False,0,4,22988,False,True,False
+P0383,45,Bronx,Bachelor,True,63154,3,20592,False,True,False
+P0384,56,Brooklyn,Masters,True,59748,3,11127,True,True,False
+P0385,32,Queens,Bachelor,True,32300,2,7162,False,False,False
+P0386,45,Queens,Doctorate,False,0,1,4112,False,True,False
+P0387,40,Queens,Masters,False,0,5,20925,True,False,False
+P0388,49,Manhattan,Some College,True,77496,2,8170,True,False,False
+P0389,31,Manhattan,Masters,False,0,3,3315,False,True,False
+P0390,28,Bronx,Bachelor,True,89885,5,15090,True,False,False
+P0391,35,Queens,Bachelor,True,33289,0,0,True,False,False
+P0392,32,Staten Island,High School,False,0,5,28195,False,True,False
+P0393,49,Bronx,Masters,False,0,0,0,True,False,False
+P0394,60,Brooklyn,High School,True,58686,1,2493,True,True,False
+P0395,50,Brooklyn,Masters,False,0,1,1029,True,False,False
+P0396,29,Bronx,Associate,True,43707,4,4544,False,False,False
+P0397,32,Brooklyn,Bachelor,True,82591,5,25160,False,True,False
+P0398,35,Queens,High School,False,0,4,13560,True,True,False
+P0399,41,Queens,Associate,True,36387,1,5406,True,False,False
+P0400,55,Staten Island,High School,True,69254,4,10264,True,True,False
+P0401,56,Staten Island,High School,False,0,1,4630,True,True,False
+P0402,59,Bronx,Masters,True,38373,3,11709,False,True,False
+P0403,46,Manhattan,Associate,True,70180,4,8000,False,False,False
+P0404,35,Bronx,Masters,True,35429,2,6562,False,False,False
+P0405,55,Bronx,Some College,True,87927,2,4762,False,True,False
+P0406,38,Manhattan,Some College,True,45844,4,18788,True,False,False
+P0407,47,Brooklyn,Associate,True,47049,2,9658,True,True,False
+P0408,56,Queens,Associate,False,0,2,12826,False,True,False
+P0409,36,Bronx,Doctorate,False,0,1,3481,False,True,False
+P0410,52,Bronx,Doctorate,True,80775,4,12608,True,False,False
+P0411,39,Bronx,Some College,True,38675,2,14534,True,True,False
+P0412,44,Queens,Bachelor,True,78800,0,0,False,False,False
+P0413,59,Manhattan,High School,True,30492,2,14294,True,False,False
+P0414,56,Staten Island,Masters,False,0,0,0,True,False,False
+P0415,43,Bronx,Associate,False,0,4,31652,True,False,False
+P0416,59,Staten Island,Associate,False,0,5,33015,False,False,False
+P0417,32,Staten Island,Associate,False,0,5,39485,False,True,False
+P0418,37,Brooklyn,Masters,False,0,2,7810,False,False,False
+P0419,32,Bronx,Masters,False,0,0,0,False,True,False
+P0420,47,Bronx,Bachelor,True,69454,3,4728,False,True,False
+P0421,40,Staten Island,Bachelor,False,0,3,22422,False,True,False
+P0422,60,Queens,High School,True,79362,1,5888,False,False,False
+P0423,58,Bronx,Doctorate,False,0,3,14532,True,True,False
+P0424,46,Staten Island,Masters,True,45556,1,3686,False,False,False
+P0425,44,Staten Island,Associate,False,0,0,0,False,False,False
+P0426,33,Brooklyn,Associate,False,0,4,30396,False,False,False
+P0427,30,Queens,Masters,False,0,0,0,False,False,False
+P0428,54,Staten Island,Associate,True,79250,5,16590,True,True,False
+P0429,29,Queens,Associate,True,77209,1,2070,True,False,False
+P0430,45,Staten Island,Doctorate,True,48121,1,1873,True,False,False
+P0431,55,Queens,High School,True,46973,4,22440,False,True,False
+P0432,28,Staten Island,Bachelor,False,0,3,18504,True,True,False
+P0433,37,Brooklyn,High School,True,72655,5,29105,False,False,False
+P0434,43,Queens,Associate,True,85878,1,2445,True,True,False
+P0435,50,Brooklyn,High School,True,83348,4,28988,True,False,False
+P0436,38,Staten Island,Doctorate,True,53464,0,0,False,False,False
+P0437,54,Queens,Some College,True,69037,1,4680,True,False,False
+P0438,51,Staten Island,High School,False,0,3,5586,True,True,False
+P0439,37,Brooklyn,Bachelor,False,0,1,4482,False,True,False
+P0440,52,Bronx,Bachelor,False,0,5,15165,True,True,False
+P0441,41,Manhattan,High School,True,72338,2,3058,True,False,False
+P0442,51,Queens,Some College,False,0,5,22250,True,True,False
+P0443,57,Bronx,Associate,True,30536,2,6334,False,True,False
+P0444,37,Staten Island,High School,False,0,2,7046,True,True,False
+P0445,42,Manhattan,Bachelor,False,0,2,14624,True,False,False
+P0446,54,Manhattan,Masters,True,83456,5,37615,True,True,False
+P0447,60,Staten Island,Some College,True,83452,0,0,True,True,False
+P0448,47,Bronx,Masters,False,0,0,0,False,False,False
+P0449,51,Staten Island,High School,True,55802,1,2517,False,False,False
+P0450,58,Bronx,Masters,False,0,4,30192,False,False,False
+P0451,56,Manhattan,Doctorate,False,0,5,39410,False,False,False
+P0452,48,Manhattan,Associate,True,60267,1,1163,True,True,False
+P0453,58,Queens,Masters,False,0,5,15410,True,False,False
+P0454,34,Manhattan,High School,False,0,5,33800,False,False,False
+P0455,47,Bronx,High School,False,0,4,20196,True,True,False
+P0456,44,Queens,Doctorate,False,0,2,9738,False,False,False
+P0457,36,Staten Island,High School,True,77660,1,1315,True,True,False
+P0458,31,Brooklyn,Associate,False,0,0,0,True,True,False
+P0459,43,Manhattan,Some College,False,0,5,37510,True,False,False
+P0460,32,Brooklyn,Doctorate,True,30048,4,18604,False,False,False
+P0461,34,Manhattan,Associate,False,0,2,11072,False,True,False
+P0462,46,Bronx,Doctorate,True,83713,5,6100,False,False,False
+P0463,58,Brooklyn,Some College,True,46473,0,0,False,True,False
+P0464,52,Queens,Masters,True,89783,1,5908,False,False,False
+P0465,34,Queens,Masters,False,0,0,0,False,False,False
+P0466,52,Manhattan,Masters,False,0,5,23330,True,False,False
+P0467,36,Brooklyn,Doctorate,True,76483,5,14020,False,True,False
+P0468,44,Bronx,Some College,True,40703,1,4827,False,False,False
+P0469,57,Manhattan,Bachelor,False,0,0,0,True,False,False
+P0470,45,Staten Island,Masters,False,0,1,2772,False,True,False
+P0471,32,Staten Island,Masters,True,58700,2,2904,True,True,False
+P0472,28,Queens,Some College,False,0,2,6430,False,False,False
+P0473,39,Manhattan,High School,True,86356,0,0,True,False,False
+P0474,39,Staten Island,High School,False,0,3,21873,False,False,False
+P0475,37,Staten Island,High School,True,33763,2,4950,False,False,False
+P0476,41,Staten Island,Bachelor,True,58235,2,3274,False,True,False
+P0477,51,Queens,High School,False,0,4,26464,False,True,False
+P0478,32,Queens,Bachelor,False,0,0,0,False,True,False
+P0479,48,Manhattan,Associate,False,0,1,2569,False,False,False
+P0480,43,Bronx,Some College,False,0,0,0,False,True,False
+P0481,39,Manhattan,Masters,False,0,0,0,False,False,False
+P0482,39,Bronx,Doctorate,True,80641,1,2924,False,True,False
+P0483,60,Staten Island,Associate,True,49210,0,0,False,True,False
+P0484,52,Manhattan,Some College,True,33292,2,15360,True,True,False
+P0485,42,Bronx,Masters,False,0,1,5095,False,False,False
+P0486,44,Brooklyn,Some College,True,76141,5,12025,True,False,False
+P0487,59,Manhattan,Associate,True,32619,3,8697,False,False,False
+P0488,29,Queens,Masters,True,46941,1,6393,True,True,False
+P0489,38,Brooklyn,Bachelor,False,0,2,5880,True,False,False
+P0490,59,Staten Island,High School,True,56374,0,0,False,False,False
+P0491,37,Queens,Doctorate,False,0,5,12810,False,True,False
+P0492,43,Brooklyn,Bachelor,True,61346,5,16120,False,True,False
+P0493,59,Bronx,Masters,True,83089,1,1623,False,True,False
+P0494,34,Brooklyn,Associate,False,0,2,6268,True,False,False
+P0495,33,Queens,Some College,True,33799,4,15172,False,False,False
+P0496,48,Brooklyn,Doctorate,False,0,2,7680,False,True,False
+P0497,28,Queens,Bachelor,False,0,2,6290,False,True,False
+P0498,54,Brooklyn,High School,False,0,5,31065,True,True,False
+P0499,47,Bronx,High School,True,82159,2,4560,True,True,False
+P0500,37,Staten Island,Doctorate,True,34552,5,16685,True,False,False
